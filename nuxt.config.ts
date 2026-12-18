@@ -7,7 +7,7 @@ export default defineNuxtConfig({
   ],
 
   // avoid unexpected changes in background modules
-  compatibilityDate: '2026-12-01',
+  compatibilityDate: '2026-12-18',
 
   // simple eslint config
   eslint: {
